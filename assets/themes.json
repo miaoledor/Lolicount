@@ -1401,41 +1401,6 @@
       "ext": "webp"
     },
     {
-      "name": "cafestella-ai",
-      "frames": 6,
-      "ext": "webp"
-    },
-    {
-      "name": "cafestella-ketsie",
-      "frames": 6,
-      "ext": "webp"
-    },
-    {
-      "name": "cafestella-nova",
-      "frames": 6,
-      "ext": "webp"
-    },
-    {
-      "name": "cafestella-riona",
-      "frames": 5,
-      "ext": "webp"
-    },
-    {
-      "name": "cafestella-rokuro",
-      "frames": 2,
-      "ext": "webp"
-    },
-    {
-      "name": "cafestella-shuna",
-      "frames": 1,
-      "ext": "webp"
-    },
-    {
-      "name": "cafestella-yuna",
-      "frames": 7,
-      "ext": "webp"
-    },
-    {
       "name": "cherino",
       "frames": 7,
       "ext": "webp"
@@ -11967,11 +11932,6 @@
     {
       "name": "senren-mako",
       "frames": 98,
-      "ext": "webp"
-    },
-    {
-      "name": "senren-mako-b",
-      "frames": 92,
       "ext": "webp"
     },
     {

@@ -48,7 +48,7 @@ assets/theme/<your-theme>/
 - 分层坐标与命名由后端 `asset.LoadCharacterTheme` 解析(见 `internal/imgcore/asset/character_loader.go`)。多图层主题与单图层主题统一存放在 `assets/theme/` 下。
 - 新增多图层主题需确保 `composer.NewThemeRegistry()` 能扫描到 `assets/theme/`。
 
-内置多图层主题例如 `lian-ren`、`furi`、`cafestella-yuna`;主题名不要求
+内置多图层主题例如 `lian-ren`、`furi`、`senren-mako`;主题名不要求
 `-ren` 后缀,加载器以目录中是否存在 `ren.json` 判断类型。
 
 #### 立绘主题 JSON 文档
@@ -168,8 +168,7 @@ PSD 导出的图层坐标清单,是一个数组,每个元素描述原图中的�
   但**同一套装内部**的部位范围不得重叠。
 - 变化数是各套装变化数之**和**而非乘积,因为套装互斥。
 - 缺少的部位直接不渲染:蒙面套装不提供 `face`,围巾上就不会多出一张嘴。
-- 实例:`assets/theme/senren-mako/config.json`、
-  `assets/theme/senren-mako-b/config.json`(千恋＊万花 / 常陸茉子)。
+- 实例:`assets/theme/senren-mako/config.json`(千恋＊万花 / 常陸茉子)。
 
 ##### `display.json` — 输出尺寸与裁剪框
 

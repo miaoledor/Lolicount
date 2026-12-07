@@ -168,7 +168,7 @@ func TestFrontendCachePolicy(t *testing.T) {
 	}
 
 	// A theme thumbnail must carry the bounded image window.
-	thumb := "images/theme-thumbs/cafestella-yuna.webp"
+	thumb := "images/theme-thumbs/senren-mako.webp"
 	if _, err := fs.Stat(assets.DistFS, "dist/"+thumb); err != nil {
 		t.Skipf("assets/dist has no %s; run `pnpm generate` to test frontend serving", thumb)
 	}

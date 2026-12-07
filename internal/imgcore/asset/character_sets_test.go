@@ -8,7 +8,7 @@ import (
 )
 
 // TestMaskedOutfitKeepsFaceOverlaySeparate locks the layer contract of the
-// two Senren Banka Mako themes. Ninja bodies already draw a scarf over the
+// Senren Banka Mako theme. Ninja bodies already draw a scarf over the
 // lower face, so exposing the positive-face mouth/blush slot on that set
 // paints a second mouth on top of the scarf. The casual bodies have a bare
 // face and need that slot. Splitting the bodies into mutually exclusive
@@ -21,7 +21,7 @@ func TestMaskedOutfitKeepsFaceOverlaySeparate(t *testing.T) {
 		t.Fatalf("open embedded theme tree: %v", err)
 	}
 
-	for _, themeName := range []string{"senren-mako", "senren-mako-b"} {
+	for _, themeName := range []string{"senren-mako"} {
 		t.Run(themeName, func(t *testing.T) {
 			manifest, cfg, err := readCharacterManifest(fsys, themeName)
 			if err != nil {

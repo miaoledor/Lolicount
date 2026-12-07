@@ -62,7 +62,7 @@ func TestCompressionSkippedWithoutAcceptEncoding(t *testing.T) {
 // thumbnails are webp (gzip buys nothing) and are skipped by Next.
 func TestCompressionSkippedForGalleryImages(t *testing.T) {
 	s := newCounterServer(t)
-	thumb := "/images/theme-thumbs/cafestella-yuna.webp"
+	thumb := "/images/theme-thumbs/senren-mako.webp"
 	if _, err := s.app.Test(httptest.NewRequest(http.MethodGet, thumb, nil)); err != nil {
 		t.Skipf("assets/dist has no %s; run `pnpm generate` to test frontend serving", thumb)
 	}

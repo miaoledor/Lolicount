@@ -40,7 +40,6 @@ export type GameKey =
   | "nekopara"
   | "chunithm"
   | "majo-saiban"
-  | "cafe-stella"
   | "bangdream"
   | "blue-archive"
   | "arknights"
@@ -83,13 +82,6 @@ export const gameMeta: Record<
       zh: "魔法少女的魔女审判",
       en: "Magical Girl Witch Trials",
       jp: "魔法少女ノ魔女裁判",
-    },
-  },
-  "cafe-stella": {
-    label: {
-      zh: "星光咖啡馆与死神之蝶",
-      en: "Cafe Stella",
-      jp: "喫茶ステラと死神の蝶",
     },
   },
   bangdream: {
@@ -367,14 +359,6 @@ export const themeMeta: ThemeMeta[] = [
     character: "常陸茉子",
     romaji: "hitachi mako",
     aliases: ["mako", "茉子"],
-  },
-  {
-    name: "senren-mako-b",
-    kind: "character",
-    gameKey: "senren-banka",
-    character: "常陸茉子",
-    romaji: "hitachi mako",
-    aliases: ["mako-b", "茉子b"],
   },
   {
     name: "senren-murasame",
@@ -1778,68 +1762,6 @@ export const themeMeta: ThemeMeta[] = [
     character: "橘シェリー(魔女化)",
     romaji: "tachibana sherry creature",
     aliases: ["sherry", "シェリー", "雪莉", "魔女化"],
-  },
-
-  // Cafe Stella (character themes, composited with faces)
-  // Slug names came from the contributor's xp3 dump dirs and do NOT match the
-  // actual sprites; art identity was verified against layer names
-  // (body_死神服 etc.), eye colors and official art (AGENTS.md: keep slugs
-  // stable so existing embed URLs keep counting, fix labels instead).
-  {
-    name: "cafestella-nova",
-    kind: "character",
-    gameKey: "cafe-stella",
-    character: "四季ナツメ",
-    romaji: "shiki natsume",
-    aliases: ["nova", "natsume", "ナツメ", "夏目", "四季夏目"],
-  },
-  {
-    name: "cafestella-yuna",
-    kind: "character",
-    gameKey: "cafe-stella",
-    character: "明月栞那",
-    romaji: "akizuki kanna",
-    aliases: ["yuna", "栞那", "kanna", "死神", "死神服"],
-  },
-  {
-    name: "cafestella-riona",
-    kind: "character",
-    gameKey: "cafe-stella",
-    character: "明月栞那",
-    romaji: "akizuki kanna",
-    aliases: ["riona", "栞那", "kanna", "冬服"],
-  },
-  {
-    name: "cafestella-ai",
-    kind: "character",
-    gameKey: "cafe-stella",
-    character: "汐山涼音",
-    romaji: "shioyama suzune",
-    aliases: ["ai", "涼音", "凉音", "suzune", "女仆"],
-  },
-  {
-    name: "cafestella-shuna",
-    kind: "character",
-    gameKey: "cafe-stella",
-    character: "明月栞那",
-    romaji: "akizuki kanna",
-    aliases: ["shuna", "栞那", "kanna", "冬服"],
-  },
-  {
-    name: "cafestella-ketsie",
-    kind: "character",
-    gameKey: "cafe-stella",
-    character: "火打谷愛衣",
-    romaji: "hiuchidani mei",
-    aliases: ["ketsie", "愛衣", "爱衣", "mei"],
-  },
-  {
-    name: "cafestella-rokuro",
-    kind: "character",
-    gameKey: "cafe-stella",
-    character: "汐山涼音",
-    romaji: "shioyama suzune",
-    aliases: ["rokuro", "涼音", "凉音", "suzune", "旗袍"],
   },
 
   // Blue Archive (story-portrait expression frames, static card themes)
