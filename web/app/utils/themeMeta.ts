@@ -353,14 +353,6 @@ export const themeMeta: ThemeMeta[] = [
     aliases: ["yoshino-b", "芳乃b"],
   },
   {
-    name: "senren-mako",
-    kind: "character",
-    gameKey: "senren-banka",
-    character: "常陸茉子",
-    romaji: "hitachi mako",
-    aliases: ["mako", "茉子"],
-  },
-  {
     name: "senren-murasame",
     kind: "character",
     gameKey: "senren-banka",
